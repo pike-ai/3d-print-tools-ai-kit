@@ -1,0 +1,45 @@
+Pike AI 3D Print Tools
+
+Unzip into a new folder on your CAD computer. Open Pike-3D in an assistant
+with terminal access and describe your design. Reopen this folder for later jobs.
+
+Assistant: read AGENTS.md and print-guide.txt. Start the first-request check
+automatically with wizard.py --first-run. Follow the guide to set up missing
+skills with approval. Verify a test export before starting the first design.
+If blocked, walk the user through GUIDED SETUP one step at a time.
+
+Using a chat without terminal access? Tell it your operating system and ask
+it to guide you through the plate.scad test in print-guide.txt. Reopen the
+export and confirm a 30 × 20 × 3 mm plate with a centred 5 mm through-hole.
+
+For manual setup, open a terminal in Pike-3D and run with Python 3.12
+  Windows         py -3.12 wizard.py
+  macOS or Linux  python3.12 wizard.py
+
+Need Python? https://www.python.org/downloads/
+Add --first-run for a local inventory and setup plan without any installs.
+Without an interactive terminal the wizard only scans. Press Enter to skip any offer. Start with OpenSCAD for basic CAD.
+The local checks create temporary test folders and verify a sample 3MF.
+No printer is contacted.
+
+What you can approve
+- Desktop installs through an available package manager. If a tool is missing
+  after installation, reopen your terminal and run the wizard again.
+- Git downloads of four public projects into tools/ at fixed revisions.
+  Review the files before installing dependencies into .print-env here.
+  Downloaded packages can change and run code on your machine.
+- Optional live connections via uv. These run third-party code with your
+  permissions. Start with a blank document. Keep Blender's server local.
+  The wizard tests each selected connector before offering registration
+  in Codex CLI (user-wide) or Claude Code (this folder). Existing names are
+  preserved. For other clients use the displayed command and environment.
+  Restart your assistant and ask it to repeat the test before editing files.
+
+Troubleshooting
+- Install missing apps using the links in print-guide.txt. For a custom
+  OpenSCAD install set OPENSCAD_PATH to the executable.
+- For embedded FreeCAD set FREECAD_PATH to the folder containing its Python
+  module and FREECAD_PYTHON to a Python executable matching its ABI.
+- For Blender enable the matching add-on and start the local server, then retry.
+- You can rerun the wizard or run check_tools.py for local validation alone.
+  Printer profiles and slicing need separate setup. See print-guide.txt.
