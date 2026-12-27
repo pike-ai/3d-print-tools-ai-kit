@@ -1,0 +1,24 @@
+diff --git a/src/processing/cylinder_builder.py b/src/processing/cylinder_builder.py
+index 9c1f86c..bca9b15 100644
+--- a/src/processing/cylinder_builder.py
++++ b/src/processing/cylinder_builder.py
+@@ -201 +201 @@ class CylinderBuilder:
+-                    thickness_value = float(interpolator([img_y, img_x]))
++                    thickness_value = interpolator([img_y, img_x]).item()
+@@ -269,2 +269,7 @@ class CylinderBuilder:
+-        # Note: No caps needed for hollow cylinder design
+-        # Caps would be added here if solid cylinder was required
++        # Join the two skins along the perimeter, leaving the bore open.
++        top = height_segments * angular_segments * 2
++        for a in range(0, angular_segments * 2, 2):
++            b = (a + 2) % (angular_segments * 2)
++            faces.extend([[b, a, a + 1], [b, a + 1, b + 1],
++                          [top + a, top + b, top + b + 1],
++                          [top + a, top + b + 1, top + a + 1]])
+diff --git a/src/utils/worker.py b/src/utils/worker.py
+index a8bd19c..1156c58 100644
+--- a/src/utils/worker.py
++++ b/src/utils/worker.py
+@@ -29 +29 @@ except (ImportError, Exception) as e:
+-    logger.warning(f"GPU builder not available, using CPU: {e}")
++    logging.getLogger(__name__).warning(f"GPU builder not available, using CPU: {e}")

@@ -1,0 +1,29 @@
+# Copies the latest starter files from the live site. Don't edit those files here; the next run replaces them.
+name: Update from the site
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    if: github.repository == 'pike-ai/3d-print-tools-ai-kit'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          curl -fsSL https://3dprinttools.apai.workers.dev/print-workspace.zip -o "$RUNNER_TEMP/starter.zip"
+          unzip -q "$RUNNER_TEMP/starter.zip" -d "$RUNNER_TEMP/new"
+          # Stop without changing anything if the download isn't the full starter.
+          for file in README.md AGENTS.md CLAUDE.md print-guide.txt lamp-tools/install.sh; do
+            test -s "$RUNNER_TEMP/new/Pike-3D/$file"
+          done
+          cp -r "$RUNNER_TEMP/new/Pike-3D/." .
+          git add -A
+          if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update from the live site"
+          git push

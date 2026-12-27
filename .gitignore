@@ -1,0 +1,8 @@
+# Downloaded tools, test files and this computer's settings
+tools/
+.print-env/
+.uv-cache/
+plate-test-*/
+cad-test-*/
+printer.json
+__pycache__/
