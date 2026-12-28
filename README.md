@@ -21,7 +21,7 @@ The first request starts with a setup check. Your assistant asks before it downl
 | `print-guide.txt` | The full design guide |
 | `AGENTS.md`, `CLAUDE.md` | The same instructions, for different assistants |
 | `wizard.py`, `check_tools.py`, `probe.py`, `plate.scad` | Setup, tool checks and a test part |
-| `filaments.js` | Bambu Lab filament colours, from [FilamentColors.xyz](https://filamentcolors.xyz/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `filaments.js` | Bambu Lab filament colours, from [FilamentColors.xyz](https://filamentcolors.xyz/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and [Bambu Studio](https://github.com/bambulab/BambuStudio) |
 | `lamp-tools/` | Optional lampshade tools for Linux |
 
 Ready-made generators for bins, lightboxes, puzzles and more are at https://3dprinttools.apai.workers.dev. No account needed.

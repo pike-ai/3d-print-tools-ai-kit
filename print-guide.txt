@@ -111,11 +111,12 @@ For Claude Code use the server's Claude instructions and check "claude mcp list"
 FILAMENT COLOURS FOR ANY DESIGN
 
 When colour matters, match the brand, material, finish and shade. Use FilamentColors.xyz for measured swatches. For Bambu Lab, read filaments.js in the workspace as a table or use https://filamentcolors.xyz/api/swatch/?manufacturer__slug=bambu-lab&page_size=100
-For other brands, search https://filamentcolors.xyz/api/swatch/?q=orange with the desired shade in place of orange. Follow next as needed. Use color_name and hex_color from the matching swatch. Cite the swatch ID and source. If lookup is unavailable or ambiguous, ask for the spool label or hex. Preserve explicit custom colours.
+For other brands, search https://filamentcolors.xyz/api/swatch/?q=orange with the desired shade in place of orange. Follow next as needed. Use color_name and hex_color from the matching swatch. In filaments.js, IDs of 10000 or more are Bambu Lab's own colour codes with its published hex, not measured swatches. Cite the swatch ID and source. If lookup is unavailable or ambiguous, ask for the spool label or hex. Preserve explicit custom colours.
 
 Use the selected hex in previews and 3MF colours. Give the part-to-filament mapping and confirm slicer profiles separately. Printed appearance varies with lighting, thickness and finish.
 API and source https://github.com/itsthejoker/filamentcolors.xyz
 Swatch data © FilamentColors.xyz, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bambu Lab colour codes from Bambu Studio https://github.com/bambulab/BambuStudio
 
 MORE THAN ONE COLOUR IN A 3MF
 

@@ -1,13 +1,22 @@
 // Bambu Lab subset of https://filamentcolors.xyz/api/swatch/?manufacturer=170&page_size=100
 // FilamentColors.xyz, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 // Matte and Marble prefixes grouped as finishes. Hex codes unchanged.
-// Each row is [family, name, hex, source swatch ID].
+// Rows with an ID of 10000 or more are colours FilamentColors.xyz has not measured. Their names, hex codes
+// and IDs (Bambu's colour codes) are Bambu Lab's own, from resources/profiles/BBL/filament/filaments_color_codes.json
+// in https://github.com/bambulab/BambuStudio
+// Each row is [family, name, hex, source ID].
 export const filaments = [
+  ["PLA Matte", "Apple Green", "#C2E189", 11502],
   ["PLA Matte", "Ash Gray", "#8D9499", 2016],
   ["PLA Matte", "Bone White", "#D4D1C3", 4885],
+  ["PLA Matte", "Caramel", "#AE835B", 11803],
   ["PLA Matte", "Charcoal", "#424344", 2018],
+  ["PLA Matte", "Dark Blue", "#042F56", 11602],
+  ["PLA Matte", "Dark Brown", "#7D6556", 11801],
+  ["PLA Matte", "Dark Chocolate", "#4D3324", 11802],
   ["PLA Matte", "Dark Green", "#656A4D", 4360],
   ["PLA Matte", "Dark Red", "#AF4749", 2019],
+  ["PLA Matte", "Desert Tan", "#E8DBB7", 11401],
   ["PLA Matte", "Grass Green", "#6BB173", 3915],
   ["PLA Matte", "Grass Green", "#76B56F", 2986],
   ["PLA Matte", "Ice Blue", "#9FD7E1", 1954],
@@ -17,21 +26,34 @@ export const filaments = [
   ["PLA Matte", "Lilac Purple", "#9389C2", 1975],
   ["PLA Matte", "Mandarin Orange", "#FC9257", 3431],
   ["PLA Matte", "Marine Blue", "#287FAC", 1953],
+  ["PLA Matte", "Nardo Gray", "#757575", 11104],
   ["PLA Matte", "Plum", "#9A3F63", 4354],
   ["PLA Matte", "Sakura Pink", "#EAB8CA", 3908],
   ["PLA Matte", "Scarlet Red", "#D34651", 1950],
+  ["PLA Matte", "Sky Blue", "#56B7E6", 11603],
   ["PLA Matte", "Terracotta", "#AF654E", 4887],
   ["PLA Marble", "Red", "#954D3F", 2562],
   ["PLA Marble", "White", "#DBDDDC", 2561],
+  ["PLA Basic", "Beige", "#F7E6DE", 10201],
   ["PLA Basic", "Blue", "#23529A", 2532],
   ["PLA Basic", "Blue Grey", "#647988", 4368],
   ["PLA Basic", "Blue Grey", "#657A89", 2820],
+  ["PLA Basic", "Bright Green", "#BECF00", 10503],
+  ["PLA Basic", "Cobalt Blue", "#0056B8", 10604],
+  ["PLA Basic", "Cocoa Brown", "#6F5034", 10802],
   ["PLA Basic", "Dark Gray", "#616364", 4358],
+  ["PLA Basic", "Gold", "#E4BD68", 10401],
   ["PLA Basic", "Grey", "#8B9398", 1870],
+  ["PLA Basic", "Hot Pink", "#F5547C", 10204],
+  ["PLA Basic", "Indigo Purple", "#482960", 10701],
+  ["PLA Basic", "Light Gray", "#D1D3D5", 10104],
   ["PLA Basic", "Maroon Red", "#8F3D41", 4888],
   ["PLA Basic", "Orange", "#F07745", 1869],
+  ["PLA Basic", "Pumpkin Orange", "#FF9016", 10301],
   ["PLA Basic", "Purple", "#6B6FB2", 4355],
+  ["PLA Basic", "Silver", "#A6A9AA", 10102],
   ["PLA Basic", "Sunflower Yellow", "#FFBD25", 4357],
+  ["PLA Basic", "Turquoise", "#00B1B7", 10605],
   ["PLA", "Alpine Green", "#4D6359", 2818],
   ["PLA", "Alpine Green Sparkle", "#4F6359", 4364],
   ["PLA", "Bambu Green", "#00A553", 1970],
